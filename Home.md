@@ -5,3 +5,7 @@ Welcome to the Idibell.tools wiki!
 
 #Data retrieval tasks
 [Fid genes related with annotation/functionalities](How-download-list-of-genes-by-functionality-or-ontology)
+
+#About...
+
+[Differences between Microarary and RNA-seq](Differences-between-microarray-and-rnaseq)
