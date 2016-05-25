@@ -24,7 +24,7 @@ EVI1_exp;Temsirolimus_IC_50
 * Third parameter is the output file where data would be stored.
 
 # Output
-Output format is `COLUMN1;COLUMN2;SUBGROUP;CORRELATION`
+Output format is `COLUMN1;COLUMN2;SUBGROUP;CORRELATION;P-VALUE`
 
 ```csv
 COLUMN1;COLUMN2;SUBGROUP;CORRELATION;P-VALUE
