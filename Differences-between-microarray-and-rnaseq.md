@@ -12,6 +12,9 @@ Affymetrix: http://www.affymetrix.com/estore/browse/level_three_category_and_chi
 
 Agilent: http://www.genomics.agilent.com/en/Gene-Expression-Microarrays/?pgid=AG-PG-6
 
-## RNA-Seq brancs
+## RNA-Seq brands
+
+Also know an "NGS" Next Generation Sequencing
+
 
 Illumina: http://www.illumina.com/techniques/sequencing/rna-sequencing/mrna-seq.html
