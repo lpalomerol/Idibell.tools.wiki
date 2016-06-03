@@ -7,6 +7,8 @@ Welcome to the Idibell.tools wiki!
 
 [Prodecure for doing automatic pearson correlations](How-use-the-automated-correlator-file)
 
+[Procedure for doing automatic data normalization](How-use-script-for-normalize-data)
+
 #Data retrieval tasks
 [Fid genes related with annotation/functionalities](How-download-list-of-genes-by-functionality-or-ontology)
 
