@@ -1,7 +1,7 @@
 Welcome to the Idibell.tools wiki!
 
 # Procedures
-[Procedure for parse TCGA code data](Procedure-for-parsing-TCGA-data)
+[Procedures for parse TCGA code data](Procedures-for-parsing-TCGA-data)
 
 [Procedure for merging two files in one using a common column](How-merge-two-files-by-one-column)
 
