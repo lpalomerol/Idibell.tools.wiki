@@ -3,3 +3,4 @@ This page defines the main which shoud be user to parse the data retrieved from 
 * [Parse and process biotab clinical data](Parse-and-process-biotab-clinical-data)
 * [Merge genomic expression files](Merge-genomic-expression-files)
 * [Filter Expression-Genes matrix](Filter-Expression-Genes-matrix)
+* [How include TCGA samples ids at REFSeqV2 UNC__IlluminaHiSeq expression files](How-include-TCGA-samples-ids-at-REFSeqV2-UNC__IlluminaHiSeq-expression-files)
