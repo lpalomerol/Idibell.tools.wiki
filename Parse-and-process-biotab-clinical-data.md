@@ -1,0 +1,20 @@
+This process receives the raw data files (clinical and follow up data) from the patients generating a txt file with basic clinical data, follow up data and calculated fields (event.death, event.recur, time.death, time.recur)
+
+## Input files
+
+* Biotab clinical data from patients
+* Biotab following data from patients
+
+## Output files
+* File with all clinical + following data fields
+* File with basic clinical + following data plus calculated fields
+
+## Process
+
+1. Create special folder (in this example with the name ANALYSIS) for scripts and data
+1. Download TCGA data
+1. Extract Clinical/Biotab/nationwidechildrens.org_clinical_patient_brca.txt file to ANALYSIS/data
+1. Extract **all** followup files with follow up data (files with column _new_tumor_event_dx_days_to_) to ANALYSIS/data
+1. Download last version of **clinical_data_dataframe_tools.R** and **follow_up_dataframe_tools.R** script, they include the useful functions.
+1. Download and adapt **clinical_data_merger.R" script, this script loads and processes the clinical + following data, generating the two output files.
+1. Enjoy the new files.
