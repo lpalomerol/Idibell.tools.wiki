@@ -9,6 +9,7 @@ Welcome to the Idibell.tools wiki!
 
 [Procedure for doing automatic data normalization](How-use-script-for-normalize-data)
 
+[Procedure for doing automated cox models for subsets of data sampes](How-run-"batch_cox.R"-script)
 #Data retrieval tasks
 [Fid genes related with annotation/functionalities](How-download-list-of-genes-by-functionality-or-ontology)
 
