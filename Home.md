@@ -3,11 +3,11 @@ Welcome to the Idibell.tools wiki!
 # Procedures
 [Procedures for parse TCGA code data](Procedures-for-parsing-TCGA-data)
 
-[Procedure for merging two files in one using a common column](How-merge-two-files-by-one-column)
+[merge_by_column.R:Procedure for merging two files in one using a common column](How-merge-two-files-by-one-column)
 
-[Prodecure for doing automatic pearson correlations](How-use-the-automated-correlator-file)
+[correlator.R:Prodecure for doing automatic pearson correlations](How-use-the-automated-correlator-file)
 
-[Procedure for doing automatic data normalization](How-use-script-for-normalize-data)
+[normalizator.R:Procedure for doing automatic data normalization](How-use-script-for-normalize-data)
 
 [batch_cox.R: Procedure for doing automated cox models for subsets of data sampes](How-run-"batch_cox.R"-script)
 #Data retrieval tasks
