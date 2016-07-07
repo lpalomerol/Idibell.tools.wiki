@@ -14,7 +14,7 @@ Welcome to the Idibell.tools wiki!
 [trasposer.R:How traspose matrix expression data](How-traspose-matrix-expression-data)
 
 #Translator
-How retrieve gene codes and names after from geneBank ids
+[How retrieve gene codes and names after from geneBank ids](How-retrieve-gene-name-and-symbosl-frmo-accession-numbers)
 
 #Data retrieval tasks
 [Fid genes related with annotation/functionalities](How-download-list-of-genes-by-functionality-or-ontology)
